@@ -63,6 +63,20 @@ class HirokiAkita:
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 </p>
 
+<!-- ===================== PIPELINE ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="32" /> Research Pipeline
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1b27','primaryTextColor':'#c0caf5','primaryBorderColor':'#7aa2f7','lineColor':'#bb9af7','fontFamily':'Fira Code, monospace'}}}%%
+flowchart LR
+  A["📱 ARCore_fetcher<br/>multi-view images + camera poses"] --> B["🕸️ GNN_Colmap<br/>SfM sparse reconstruction"]
+  B --> C["🧊 ZeroGS<br/>3DGS from scratch"]
+  C --> D["🚀 Feed-forward 3DGS<br/>AR-guided embeddings"]
+  A -. camera poses .-> D
+  classDef now fill:#bb9af7,stroke:#7aa2f7,color:#1a1b27,stroke-width:2px
+  class D now
+```
+
 <!-- ===================== PROJECTS ===================== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" /> Featured Projects
 
@@ -125,6 +139,10 @@ class HirokiAkita:
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=victor-von-pooh&theme=tokyonight" />
 </p>
 
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=victor-von-pooh&theme=tokyo-night&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5&area=true&area_color=7aa2f7&hide_border=true&radius=8" />
+</p>
+
 <!-- ===================== STREAK ===================== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="32" /> Streak
 
@@ -132,8 +150,16 @@ class HirokiAkita:
   <img width="100%" src="https://streak-stats.demolab.com?user=victor-von-pooh&theme=tokyonight&hide_border=true&background=1a1b27&ring=bb9af7&fire=bb9af7&currStreakLabel=7aa2f7&date_format=Y.n.j" />
 </p>
 
-<!-- ===================== SNAKE ===================== -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="32" /> Contribution Snake
+<!-- ===================== CONTRIBUTIONS ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="32" /> Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victor-von-pooh/victor-von-pooh/output/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/victor-von-pooh/victor-von-pooh/output/profile-gitblue.svg" />
+    <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/victor-von-pooh/victor-von-pooh/output/profile-night-view.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
