@@ -1,11 +1,11 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:7aa2f7,100:bb9af7&height=220&section=header&text=Hiroki%20Akita&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=3D%20Vision%20%C3%97%20Machine%20Learning%20%C3%97%20Quantum&descSize=20&descAlignY=58" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:7aa2f7,100:bb9af7&height=220&section=header&text=Hiroki%20Akita&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Build%20it%20from%20scratch%20to%20understand%20it&descSize=20&descAlignY=58" />
 </p>
 
 <p align="center">
   <a href="https://github.com/victor-von-pooh">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Reconstructing+the+world+in+Gaussians+%F0%9F%A7%8A;From+AR+camera+poses+to+3D+point+clouds+%F0%9F%93%B1;GNN+%C3%97+Combinatorial+Optimization+%F0%9F%95%B8%EF%B8%8F;Building+PyTorch+training+infra+from+scratch+%F0%9F%94%A5;Exploring+Quantum+Computing+with+Qiskit+%E2%9A%9B%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=What+I+cannot+create%2C+I+do+not+understand.;Rebuilding+the+whole+ML+lifecycle+from+scratch+%F0%9F%94%A7;Gaussian+Splatting+in+pure+Python+%F0%9F%A7%8A;Quantum+algorithms+with+Qiskit+%E2%9A%9B%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,21 +25,20 @@
 
 ```python
 class HirokiAkita:
+    """What I cannot create, I do not understand."""
+
     def __init__(self):
         self.handle   = "victor-von-pooh"
         self.location = "Japan 🇯🇵"
-        self.focus    = [
-            "3D Gaussian Splatting",       # scratch 実装から feed-forward 推論まで
-            "3D Reconstruction / SfM",     # AR camera pose × multi-view images
-            "Graph Neural Networks",       # GNN × 組合せ最適化で点群を削減
-            "Mathematical Optimization",
-            "Quantum Computing",           # Qiskit / QCoder
-        ]
-        self.now      = "Feed-forward 3DGS from AR-guided embeddings"
+        self.approach = "仕組みを理解するために, まず自分の手でゼロから作る"
+        self.building = "ML-* : 機械学習の全工程を, 問題設定から推論・提供まで自作する"
+        self.rebuilt  = {                          # 作って理解してきたもの
+            "Gaussian Splatting":     "ZeroGS",
+            "SfM (COLMAP)":           "GNN_Colmap",
+            "Reinforcement Learning": "RL_Zero",
+            "Quantum Optimization":   "QuantumComputingForOptimization",
+        }
         self.writing  = "https://qiita.com/Hiroki_Akita"
-
-    def motto(self) -> str:
-        return "Build it from scratch, then make it fast."
 ```
 
 <!-- ===================== TECH STACK ===================== -->
@@ -63,61 +62,48 @@ class HirokiAkita:
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 </p>
 
-<!-- ===================== PIPELINE ===================== -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="32" /> Research Pipeline
+<!-- ===================== NOW BUILDING ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="32" /> Now Building — <code>ML-*</code>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1b27','primaryTextColor':'#c0caf5','primaryBorderColor':'#7aa2f7','lineColor':'#bb9af7','fontFamily':'Fira Code, monospace'}}}%%
-flowchart LR
-  A["📱 ARCore_fetcher<br/>multi-view images + camera poses"] --> B["🕸️ GNN_Colmap<br/>SfM sparse reconstruction"]
-  B --> C["🧊 ZeroGS<br/>3DGS from scratch"]
-  C --> D["🚀 Feed-forward 3DGS<br/>AR-guided embeddings"]
-  A -. camera poses .-> D
-  classDef now fill:#bb9af7,stroke:#7aa2f7,color:#1a1b27,stroke-width:2px
-  class D now
-```
+> 機械学習の「使い方」ではなく「仕組み」を理解するために, ライフサイクルの全工程を自分で作っています.
 
-<!-- ===================== PROJECTS ===================== -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" /> Featured Projects
+<table>
+  <tr><th align="left">工程</th><th align="left">Engine</th><th align="left">App</th></tr>
+  <tr><td>🎯 問題設定</td><td><a href="https://github.com/victor-von-pooh/ML-Quest"><b>ML-Quest</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Pathfinder"><b>ML-Pathfinder</b></a></td></tr>
+  <tr><td>🔍 データ探索</td><td><a href="https://github.com/victor-von-pooh/ML-EDA"><b>ML-EDA</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Fathom"><b>ML-Fathom</b></a></td></tr>
+  <tr><td>🧩 モデル設計</td><td><a href="https://github.com/victor-von-pooh/ML-ModelControl"><b>ML-ModelControl</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-CreateArchitecture"><b>ML-CreateArchitecture</b></a></td></tr>
+  <tr><td>🔥 学習・実験</td><td><a href="https://github.com/victor-von-pooh/ML-Found"><b>ML-Found</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Dashboard"><b>ML-Dashboard</b></a></td></tr>
+  <tr><td>🚀 推論・提供</td><td><a href="https://github.com/victor-von-pooh/ML-Inference"><b>ML-Inference</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Provide"><b>ML-Provide</b></a></td></tr>
+  <tr><td>🖥️ 統合</td><td><a href="https://github.com/victor-von-pooh/ML-Studio"><b>ML-Studio</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Mobile"><b>ML-Mobile</b></a></td></tr>
+</table>
+
+<sub>🧪 各モジュールの動作検証は <a href="https://github.com/victor-von-pooh/ML_tester">ML_tester</a> で.</sub>
+
+<!-- ===================== LAB ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Test%20Tube.png" width="32" /> Lab — 作って理解してきたもの
 
 <table>
   <tr>
     <th align="left">🧊 3D Vision</th>
-    <th align="left">🧠 ML Infrastructure</th>
+    <th align="left">⚛️ Quantum</th>
+    <th align="left">🧠 Neural Nets & Tools</th>
   </tr>
   <tr valign="top">
-    <td width="50%">
-      <b><a href="https://github.com/victor-von-pooh/ZeroGS">ZeroGS</a></b><br/>
-      <sub>Gaussian Splatting を Python のみでスクラッチ実装</sub><br/><br/>
-      <b><a href="https://github.com/victor-von-pooh/GNN_Colmap">GNN_Colmap</a></b><br/>
-      <sub>COLMAP の SfM 疎復元を GNN で再実装</sub><br/><br/>
-      <b><a href="https://github.com/victor-von-pooh/ARCore_fetcher">ARCore_fetcher</a></b><br/>
-      <sub>ARCore で多視点画像 + カメラ姿勢を撮影・書き出す Android アプリ</sub><br/><br/>
-      <b><a href="https://github.com/victor-von-pooh/Translucent">Translucent</a></b><br/>
-      <sub>BiRefNet による完全オンデバイス背景除去アプリ</sub>
+    <td width="34%">
+      <a href="https://github.com/victor-von-pooh/ZeroGS"><b>ZeroGS</b></a><br/><sub>3DGS を Python のみで</sub><br/>
+      <a href="https://github.com/victor-von-pooh/GNN_Colmap"><b>GNN_Colmap</b></a><br/><sub>SfM 疎復元を GNN で</sub><br/>
+      <a href="https://github.com/victor-von-pooh/ARCore_fetcher"><b>ARCore_fetcher</b></a><br/><sub>多視点画像 + カメラ姿勢の撮影</sub><br/>
+      <a href="https://github.com/victor-von-pooh/Translucent"><b>Translucent</b></a><br/><sub>オンデバイス背景除去</sub>
     </td>
-    <td width="50%">
-      <b><a href="https://github.com/victor-von-pooh/ML-Found">ML-Found</a></b><br/>
-      <sub>config から PyTorch モデルを自動学習させる基盤</sub><br/><br/>
-      <b><a href="https://github.com/victor-von-pooh/ML-Dashboard">ML-Dashboard</a></b><br/>
-      <sub>ML-Found の実験結果を比較するローカル Web アプリ</sub><br/><br/>
-      <b><a href="https://github.com/victor-von-pooh/OddNN">OddNN</a></b><br/>
-      <sub>ちょっと変わったニューラルネットワークのクラス集</sub><br/><br/>
-      <b><a href="https://github.com/victor-von-pooh/arXiv_finder">arXiv_finder</a></b><br/>
-      <sub>arXiv の論文をまとめるツール</sub>
+    <td width="33%">
+      <a href="https://github.com/victor-von-pooh/QuantumComputingForOptimization"><b>QuantumComputingForOptimization</b></a><br/><sub>Qiita 記事対応: 量子最適化</sub><br/>
+      <a href="https://github.com/victor-von-pooh/OneHot"><b>OneHot</b></a><br/><sub>Qiskit で W 状態を生成</sub><br/>
+      <a href="https://github.com/victor-von-pooh/QCoder"><b>QCoder</b></a><br/><sub>QCoder の解答集</sub>
     </td>
-  </tr>
-  <tr>
-    <th align="left" colspan="2">⚛️ Quantum Computing</th>
-  </tr>
-  <tr valign="top">
-    <td width="50%">
-      <b><a href="https://github.com/victor-von-pooh/QuantumComputingForOptimization">QuantumComputingForOptimization</a></b><br/>
-      <sub>Qiita「Qiskit を使った量子最適化アルゴリズムの応用へ」対応リポジトリ</sub>
-    </td>
-    <td width="50%">
-      <b><a href="https://github.com/victor-von-pooh/OneHot">OneHot</a></b><br/>
-      <sub>Qiskit で W 状態を生成</sub>
+    <td width="33%">
+      <a href="https://github.com/victor-von-pooh/OddNN"><b>OddNN</b></a><br/><sub>変なニューラルネットワーク集</sub><br/>
+      <a href="https://github.com/victor-von-pooh/RL_Zero"><b>RL_Zero</b></a><br/><sub>強化学習をゼロから</sub><br/>
+      <a href="https://github.com/victor-von-pooh/arXiv_finder"><b>arXiv_finder</b></a><br/><sub>arXiv 論文のまとめ</sub>
     </td>
   </tr>
 </table>
