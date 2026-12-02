@@ -31,8 +31,7 @@ jobs:
 
       - name: Collect 3D SVGs into dist
         run: |
-          mkdir -p dist
-          cp profile-3d-contrib/*.svg dist/
+          sudo cp profile-3d-contrib/*.svg dist/
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
