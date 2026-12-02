@@ -31,7 +31,7 @@ class HirokiAkita:
         self.handle   = "victor-von-pooh"
         self.location = "Japan 🇯🇵"
         self.approach = "仕組みを理解するために, まず自分の手でゼロから作る"
-        self.building = "ML-* : 機械学習の全工程を, 問題設定から推論・提供まで自作する"
+        self.building = "ML-* : 機械学習を全て GUI 上で行う (問題の設定 → 推論)"
         self.rebuilt  = {                          # 作って理解してきたもの
             "Gaussian Splatting":     "ZeroGS",
             "SfM (COLMAP)":           "GNN_Colmap",
@@ -65,19 +65,21 @@ class HirokiAkita:
 <!-- ===================== NOW BUILDING ===================== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="32" /> Now Building — <code>ML-*</code>
 
-> 機械学習の「使い方」ではなく「仕組み」を理解するために, ライフサイクルの全工程を自分で作っています.
+> **機械学習を全て GUI 上で行う** ── 問題の設定から推論まで, 5 つの段階をライブラリと Web アプリの対で作り, 1 つのアプリに束ねています.
 
 <table>
-  <tr><th align="left">工程</th><th align="left">Engine</th><th align="left">App</th></tr>
-  <tr><td>🎯 問題設定</td><td><a href="https://github.com/victor-von-pooh/ML-Quest"><b>ML-Quest</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Pathfinder"><b>ML-Pathfinder</b></a></td></tr>
-  <tr><td>🔍 データ探索</td><td><a href="https://github.com/victor-von-pooh/ML-EDA"><b>ML-EDA</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Fathom"><b>ML-Fathom</b></a></td></tr>
-  <tr><td>🧩 モデル設計</td><td><a href="https://github.com/victor-von-pooh/ML-ModelControl"><b>ML-ModelControl</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-CreateArchitecture"><b>ML-CreateArchitecture</b></a></td></tr>
-  <tr><td>🔥 学習・実験</td><td><a href="https://github.com/victor-von-pooh/ML-Found"><b>ML-Found</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Dashboard"><b>ML-Dashboard</b></a></td></tr>
-  <tr><td>🚀 推論・提供</td><td><a href="https://github.com/victor-von-pooh/ML-Inference"><b>ML-Inference</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Provide"><b>ML-Provide</b></a></td></tr>
-  <tr><td>🖥️ 統合</td><td><a href="https://github.com/victor-von-pooh/ML-Studio"><b>ML-Studio</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Mobile"><b>ML-Mobile</b></a></td></tr>
+  <tr><th align="left">段階</th><th align="left">ライブラリ</th><th align="left">Web アプリ</th></tr>
+  <tr><td>🎯 問題の設定</td><td><a href="https://github.com/victor-von-pooh/ML-Quest"><b>ML-Quest</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Pathfinder"><b>ML-Pathfinder</b></a></td></tr>
+  <tr><td>🔍 データの分析</td><td><a href="https://github.com/victor-von-pooh/ML-EDA"><b>ML-EDA</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Fathom"><b>ML-Fathom</b></a></td></tr>
+  <tr><td>🧩 モデルの作成・選定</td><td><a href="https://github.com/victor-von-pooh/ML-ModelControl"><b>ML-ModelControl</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-CreateArchitecture"><b>ML-CreateArchitecture</b></a></td></tr>
+  <tr><td>🔥 学習・評価</td><td><a href="https://github.com/victor-von-pooh/ML-Found"><b>ML-Found</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Dashboard"><b>ML-Dashboard</b></a></td></tr>
+  <tr><td>🚀 推論</td><td><a href="https://github.com/victor-von-pooh/ML-Inference"><b>ML-Inference</b></a></td><td><a href="https://github.com/victor-von-pooh/ML-Provide"><b>ML-Provide</b></a></td></tr>
+  <tr><td colspan="3" align="center"><sub>⬇ 5 つの Web アプリを 1 つのコマンド・1 つのポートで束ねる</sub></td></tr>
+  <tr><td>🖥️ 統合</td><td colspan="2"><a href="https://github.com/victor-von-pooh/ML-Studio"><b>ML-Studio</b></a><br/><sub>5 つの段階を上の帯で行き来し, 選んだ問題と前の段階の結果を次の段階へそのまま渡す</sub></td></tr>
+  <tr><td>📱 スマホ</td><td colspan="2"><a href="https://github.com/victor-von-pooh/ML-Mobile"><b>ML-Mobile</b></a><br/><sub>ML-Studio に Tailscale でつなぐ Android アプリ. 学習の進みと結果を見て, 終わりを通知で受け取り, 写真で推論する</sub></td></tr>
 </table>
 
-<sub>🧪 各モジュールの動作検証は <a href="https://github.com/victor-von-pooh/ML_tester">ML_tester</a> で.</sub>
+<sub>🧪 12 のリポジトリを利用者の立場でまとめて使い, いろいろなタスクで確かめる場: <a href="https://github.com/victor-von-pooh/ML_tester"><b>ML_tester</b></a></sub>
 
 <!-- ===================== LAB ===================== -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Test%20Tube.png" width="32" /> Lab — 作って理解してきたもの
