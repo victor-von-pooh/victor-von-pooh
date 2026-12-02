@@ -100,7 +100,7 @@ class HirokiAkita:
     <td width="33%">
       <a href="https://github.com/victor-von-pooh/QuantumComputingForOptimization"><b>QuantumComputingForOptimization</b></a><br/><sub>Qiita 記事対応: 量子最適化</sub><br/>
       <a href="https://github.com/victor-von-pooh/OneHot"><b>OneHot</b></a><br/><sub>Qiskit で W 状態を生成</sub><br/>
-      <a href="https://github.com/victor-von-pooh/QCoder"><b>QCoder</b></a><br/><sub>QCoder の解答集</sub>
+      <a href="https://github.com/victor-von-pooh/QCoder"><b>QCoder</b></a><br/><sub>量子プログラミングコンテスト <a href="https://www.qcoder.jp/ja">QCoder</a> で勉強する</sub>
     </td>
     <td width="33%">
       <a href="https://github.com/victor-von-pooh/OddNN"><b>OddNN</b></a><br/><sub>変なニューラルネットワーク集</sub><br/>
